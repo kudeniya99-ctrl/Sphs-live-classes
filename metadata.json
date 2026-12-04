@@ -1,0 +1,6 @@
+{
+  "name": "StudyCast Live",
+  "description": "Interactive online study classroom with live streaming, secure OTP identity verification, hold-to-switch Admin/Student roles, and instant stream alerts for all members.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
